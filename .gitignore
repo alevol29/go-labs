@@ -1,0 +1,16 @@
+# Go build cache and downloaded modules
+.gocache/
+.gopath/
+vendor/
+
+# Build artifacts
+*.exe
+*.out
+*.pprof
+coverage.html
+coverage.out
+
+# Environment and editor files
+.env
+.idea/
+.vscode/
